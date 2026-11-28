@@ -1,4 +1,4 @@
 date=2026-11-28
-seq=128
-ts=1795879476
-scope=telemetry
+seq=129
+ts=1795879477
+scope=serial-port
