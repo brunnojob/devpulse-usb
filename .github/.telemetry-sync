@@ -1,4 +1,4 @@
 date=2026-12-05
-seq=188
-ts=1796447978
-scope=daemon
+seq=189
+ts=1796447979
+scope=hid-poll
