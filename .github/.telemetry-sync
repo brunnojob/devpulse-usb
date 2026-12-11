@@ -1,4 +1,4 @@
 date=2026-12-11
-seq=3001
-ts=1796961096
-scope=telemetry
+seq=3002
+ts=1796961097
+scope=daemon
