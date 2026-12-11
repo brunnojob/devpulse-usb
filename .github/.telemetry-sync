@@ -1,4 +1,4 @@
 date=2026-12-11
-seq=590
-ts=1796958685
-scope=telemetry
+seq=591
+ts=1796958686
+scope=hid-poll
