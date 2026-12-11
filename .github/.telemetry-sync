@@ -1,4 +1,4 @@
 date=2026-12-11
-seq=1929
-ts=1796960024
-scope=hid-poll
+seq=1930
+ts=1796960025
+scope=serial-port
