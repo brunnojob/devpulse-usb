@@ -1,4 +1,4 @@
 date=2026-12-11
-seq=1991
-ts=1796960086
-scope=serial-port
+seq=1992
+ts=1796960087
+scope=daemon
